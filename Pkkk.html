@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Person Profile & Booking</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f2f4f8;
+    }
+
+    .profile-card {
+      background: #ffffff;
+      width: 360px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 24px;
+    }
+
+    .profile-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 16px;
+    }
+
+    .profile-card h2 {
+      margin: 8px 0 4px;
+      font-size: 22px;
+      color: #333;
+    }
+
+    .role {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .cost {
+      font-size: 16px;
+      font-weight: bold;
+      color: #16a34a;
+      margin-bottom: 16px;
+    }
+
+    .booking-form {
+      text-align: left;
+      margin-top: 16px;
+    }
+
+    .booking-form label {
+      font-size: 13px;
+      color: #555;
+    }
+
+    .booking-form input,
+    .booking-form select {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background: #4338ca;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #666;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <img src="C:\Users\91763\Music\prabhakar.jpg" alt="Profile Photo" />
+    <h2> PRABHAKR LORU </h2>
+    <div class="role">SASTA sex worker</div>
+    <div class="cost">₹500 / hour</div>
+
+    <form class="booking-form">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required />
+
+      <label>Date</label>
+      <input type="date" required />
+
+      <label>Time Slot</label>
+      <select required>
+        <option value="">Select time</option>
+        <option>10:00 AM – 11:00 AM</option>
+        <option>12:00 PM – 1:00 PM</option>
+        <option>3:00 PM – 4:00 PM</option>
+        <option>5:00 PM – 6:00 PM</option>
+      </select>
+
+      <button type="submit">Book Now</button>
+    </form>
+
+    <div class="note">Payment will be collected after confirmation</div>
+  </div>
+</body>
+</html>
